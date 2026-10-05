@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <title>AI Link Hunter</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🛡️ AI Link Hunter</h1>
+<button id="darkModeBtn">🌙 الوضع الداكن</button>
+        <p>أدخل الرابط لفحصه ومعرفة ما إذا كان آمنًا أو مشبوهًا</p>
+
+        <form method="POST">
+
+            <input
+                type="text"
+                name="url"
+                placeholder="https://example.com"
+                required
+            >
+
+            <button type="submit">
+                🔍 فحص الرابط
+            </button>
+
+        </form>
+
+        {% if result %}
+            <div class="result">
+                {{ result }}
+            </div>
+        {% endif %}
+<script>
+    const darkModeBtn = document.getElementById("darkModeBtn");
+
+    // استرجاع الوضع المحفوظ
+    if (localStorage.getItem("darkMode") === "enabled") {
+        document.body.classList.add("dark-mode");
+        darkModeBtn.textContent = "☀️ الوضع الفاتح";
+    }
+
+    darkModeBtn.addEventListener("click", function () {
+
+        document.body.classList.toggle("dark-mode");
+
+        if (document.body.classList.contains("dark-mode")) {
+            localStorage.setItem("darkMode", "enabled");
+            darkModeBtn.textContent = "☀️ الوضع الفاتح";
+        } else {
+            localStorage.setItem("darkMode", "disabled");
+            darkModeBtn.textContent = "🌙 الوضع الداكن";
+        }
+
+    });
+</script>
