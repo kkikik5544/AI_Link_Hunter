@@ -1,4 +1,4 @@
-\# 🛡️ AI Link Hunter
+ 🛡️ AI Link Hunter
 
 
 
@@ -10,7 +10,7 @@ The project analyzes different features of a URL and uses a trained Machine Lear
 
 
 
-\## 🎯 Project Goal
+ 🎯 Project Goal
 
 
 
@@ -40,7 +40,7 @@ The goal of this project is to help users identify suspicious links and reduce t
 
 
 
-\## 🔍 How It Works
+ 🔍 How It Works
 
 
 
@@ -58,7 +58,7 @@ The goal of this project is to help users identify suspicious links and reduce t
 
 
 
-\## 🤖 Machine Learning Model
+ 🤖 Machine Learning Model
 
 
 
@@ -100,7 +100,7 @@ The model achieved approximately \*\*99.42% accuracy\*\* on the test set.
 
 
 
-\## 📁 Project Structure
+ 📁 Project Structure
 
 
 
